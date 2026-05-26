@@ -1,0 +1,54 @@
+.container{
+    display:grid;
+    grid-template-columns: 1fr 2fr 1fr 2fr;
+    gap:20px;
+}
+
+.card{
+    /* background:#222; */
+    color:white;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding:40px;
+    text-align:center;
+    border-radius:10px;
+}
+
+.card:nth-child(1){ 
+    background: #FF3B30;
+}
+
+.card:nth-child(2){ 
+    background: #FF9500;
+}
+
+.card:nth-child(3){ 
+    background: #FFCC00; 
+}
+
+.card:nth-child(4){ 
+    background: #34C759;
+}
+
+.card:nth-child(5){ 
+    background: #30D158; 
+}
+
+.card:nth-child(6){ 
+    background: #32ADE6; 
+}
+
+.card:nth-child(7){ 
+    background: #007AFF; 
+}
+
+.card:nth-child(8){ 
+    background: #5856D6; 
+}
+
+.card:nth-child(9){ 
+    background: #AF52DE; 
+}
+
+.card:nth-child(10){
+    background: #FF2D55; 
+}     
