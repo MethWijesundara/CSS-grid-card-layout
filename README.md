@@ -11,3 +11,10 @@ It includes a set of colorful cards arranged using grid columns and spacing.
 ## Built with
 - HTML5
 - CSS3
+
+## What I learned
+While building this project, I learned:
+- How CSS Grid creates rows and columns
+- How `grid-template-columns` and `grid-template-rows` work
+- How to use `gap` for spacing
+- How `nth-child()` can be used instead of multiple IDs
